@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "ioseeth"
-version = "0.1.16"
+version = "0.1.17"
 description = "Utilities to parse blockchain data and look for threat indicators"
 authors = ["apehex <17317183+apehex@users.noreply.github.com>"]
 readme = ".github/README.md"
